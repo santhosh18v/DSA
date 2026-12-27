@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2785-sort-vowels-in-a-string](https://github.com/santhosh18v/DSA/tree/master/2785-sort-vowels-in-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/santhosh18v/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3798-largest-even-number](https://github.com/santhosh18v/DSA/tree/master/3798-largest-even-number) |
+| [3894-traffic-signal-color](https://github.com/santhosh18v/DSA/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/santhosh18v/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/santhosh18v/DSA/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/santhosh18v/DSA/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/santhosh18v/DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2460-apply-operations-to-an-array](https://github.com/santhosh18v/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/santhosh18v/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/santhosh18v/DSA/tree/master/3701-compute-alternating-sum) |
+| [3894-traffic-signal-color](https://github.com/santhosh18v/DSA/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
